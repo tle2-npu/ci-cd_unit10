@@ -123,7 +123,7 @@ function sortAlbums() {
             case 'album':
                 return a.album.localeCompare(b.album);
             case 'year':
-                return b.year - a.year;
+                return a.year - b.year;
             default:
                 return 0;
         }
